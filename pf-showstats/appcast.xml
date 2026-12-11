@@ -1,0 +1,18 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>PF ShowStats</title>
+        <item>
+            <title>1.4</title>
+            <pubDate>Fri, 11 Dec 2026 15:16:23 -0600</pubDate>
+            <link>https://github.com/alecksjaycubd/pf-releases/releases</link>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.7</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[PF ShowStats now checks for updates. It looks for a newer version once, when it opens, and asks before downloading or installing anything. It never checks while it's open and running a show.
+To look at any other time, choose Check for Updates… from the PF ShowStats menu.
+]]></description>
+            <enclosure url="https://github.com/alecksjaycubd/pf-releases/releases/download/pf-showstats-v1.4-build9/PF-ShowStats-1.4.dmg" length="6182350" type="application/octet-stream" sparkle:edSignature="AQytS13qfs+TVHWT7iYVd0oA1hBF4vx52I5GfqUuOHXN6WUW4xJKRordDldxa7q5kPyF9pAnyQXRz4PjjKCBDw=="/>
+        </item>
+    </channel>
+</rss>
