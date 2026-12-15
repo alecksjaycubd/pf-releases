@@ -4,6 +4,17 @@
         <title>PF HomeBase</title>
         <item>
             <title>1.2</title>
+            <pubDate>Tue, 15 Dec 2026 15:14:25 -0600</pubDate>
+            <link>https://github.com/alecksjaycubd/pf-releases/releases</link>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[The ring that marks where the cursor landed now pulses four times instead of once, so it's easier to spot.
+]]></description>
+            <enclosure url="https://github.com/alecksjaycubd/pf-releases/releases/download/pf-homebase-v1.2-build8/PF-HomeBase-1.2.dmg" length="3531802" type="application/octet-stream" sparkle:edSignature="wJeFgSTKnvGiiZ10gJnkxYAQJxK8cvrAnOZ28s5rCg2Mzgh0EKuXGV1wjiL6YEQBOIIp3nNRgtmRgep3ofD7Bg=="/>
+        </item>
+        <item>
+            <title>1.2</title>
             <pubDate>Fri, 11 Dec 2026 11:22:00 -0600</pubDate>
             <link>https://github.com/alecksjaycubd/pf-releases/releases</link>
             <sparkle:version>7</sparkle:version>
